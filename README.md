@@ -28,3 +28,4 @@ market-event-analyzer/
 ├── requirements.txt       # project dependencies
 ├── .gitignore             # files ignored by git
 └── README.md
+```
