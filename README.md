@@ -5,6 +5,22 @@ AI-assisted analysis of news events and their potential market impact.
 ## Goal
 To build a modular pipeline that collects news and generates structured market impact analysis.
 
+## Current Status
+
+Implemented:
+- RSS news fetching
+- Source validation
+- Multi-source aggregation
+- Text cleaning and normalization
+- Deduplication
+- Last-24-hour filtering
+- Timestamp-based sorting
+- Raw JSON snapshot saving
+
+Current data sources:
+- MarketWatch
+- Bloomberg Markets
+
 ## Project Structure
 
 ```text
