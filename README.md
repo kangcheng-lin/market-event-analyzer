@@ -1,15 +1,15 @@
 # Market Event Analyzer
 
-AI-assisted analysis of news events and their potential market impact.
+AI-powered pipeline that converts financial news into structured, machine-readable market signals.
 
 ## Goal
 To build a modular pipeline that collects news and generates structured market impact analysis.
 
 ## Current Status
 
-V1 is complete.
+**V1 complete**
 
-### Key Features
+## Key Features
 - Multi-source RSS ingestion (MarketWatch, Bloomberg)
 - Data cleaning, normalization, and deduplication
 - LLM-based structured market event analysis
@@ -49,9 +49,9 @@ OPENAI_API_KEY=your_api_key_here
 python main.py
 ```
 
-## Example Output
+### Example Output
 
-### JSON
+#### JSON (Structured Analysis)
 
 ```json
 {
