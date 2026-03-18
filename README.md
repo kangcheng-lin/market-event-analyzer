@@ -35,10 +35,13 @@ conda activate market-env
 pip install -r requirements.txt
 ```
 
-### 3. Set up API key
+### 3. Set up API Key
 
-Create a .env file in the project root: 
+Create a `.env` file in the project root:
+
+```text
 OPENAI_API_KEY=your_api_key_here
+```
 
 ### 4. Run the pipeline
 
