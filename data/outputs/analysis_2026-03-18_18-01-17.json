@@ -1,0 +1,180 @@
+[
+    {
+        "date": "2026-03-18 17:39:00",
+        "headline": "Wave of sports-betting scandals proves the need for an independent watchdog to protect a $165 billion market",
+        "source": "MarketWatch",
+        "summary": "As indictments mount, the gaming industry faces a trust deficit with fans and stock investors that only an integrity commissioner can fix.",
+        "event_type": "regulation",
+        "region": "global",
+        "affected_sectors": [
+            "gaming",
+            "entertainment",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "sports betting stocks",
+            "gaming ETFs",
+            "entertainment equities"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "Negative impact on gaming stocks and related equities due to increased uncertainty and reputational damage.",
+        "medium_term_impact": "Potential stabilization or recovery if an independent watchdog is implemented, restoring investor and consumer confidence.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "Details on the extent and impact of these scandals and any regulatory response remain unclear, making it difficult to assess the pricing fully.",
+        "confidence": "medium",
+        "reasoning": "The scandals cause trust and integrity concerns, likely reducing investor appetite for sports betting equities in the short term; however, an independent watchdog could mitigate risks over time. The absence of clarity on regulatory response and market reaction adds uncertainty.",
+        "key_risks": [
+            "Escalation of scandals leading to heavier regulatory actions",
+            "Delayed or ineffective response from the industry",
+            "Market overreaction or panic selling"
+        ],
+        "what_to_watch": [
+            "Announcements of regulatory changes or the appointment of a watchdog",
+            "Earnings and guidance from major gaming companies",
+            "Market sentiment toward consumer discretionary and gaming sectors"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:37:42",
+        "headline": "What's Eating Away at Inheritance Money",
+        "source": "Bloomberg",
+        "summary": "Paula Steele, director at John Lamb Hill Oldridge, talks about passing along an inheritance. She speaks to Bloomberg's Merryn Somerset Webb at an event for Bloomberg.com subscribers in London on March 18.",
+        "event_type": "other",
+        "region": "UK",
+        "affected_sectors": [
+            "financials",
+            "wealth management",
+            "estate planning",
+            "legal services"
+        ],
+        "affected_assets": [
+            "equities",
+            "bonds",
+            "real estate"
+        ],
+        "market_direction": "uncertain",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The event discusses the challenges related to inheritance, but there is no specific new data or policy changes that would directly influence market pricing at this point.",
+        "confidence": "low",
+        "reasoning": "The news focuses on qualitative commentary around inheritance issues rather than concrete, market-moving developments. Without clear indications of policy, tax changes, or market shifts, the effect on equities, interest rates, or major asset classes is ambiguous. The topic could influence sectors tied to wealth transfer and estate management, but the transmission channel to broader market impacts is unclear.",
+        "key_risks": [
+            "Potential future tax or regulatory changes on inheritance",
+            "Shifts in wealth distribution affecting investment patterns",
+            "Uncertainty about policy responses in inheritance and estate planning"
+        ],
+        "what_to_watch": [
+            "Announcements on inheritance tax or estate legislation",
+            "Changes in wealth management industry guidance",
+            "Market reactions to related financial planning innovations"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:23:03",
+        "headline": "Trump ‘Thrilled’ With FCC’s Carr Warning",
+        "source": "Bloomberg",
+        "summary": "President Donald Trump expressed support for FCC Chairman Brendan Carr's warning to broadcasters to adjust news coverage on the Iran war or risk losing licenses. Trump criticized media for allegedly spreading Iranian disinformation.",
+        "event_type": "regulation",
+        "region": "United States",
+        "affected_sectors": [
+            "media",
+            "telecommunications"
+        ],
+        "affected_assets": [
+            "broadcast media stocks",
+            "telecommunications stocks"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Potential volatility in media and telecom equities due to concerns about regulatory intervention and political interference in news coverage.",
+        "medium_term_impact": "Increased regulatory scrutiny could pressure media companies' operations and revenues, potentially leading to higher compliance costs and content risks that may weigh on valuations.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The regulatory stance towards media content control is a developing issue with unpredictable enforcement dynamics, making it unclear to what extent markets have incorporated this risk.",
+        "confidence": "medium",
+        "reasoning": "The FCC chairman's warning coupled with Trump's public support signals heightened regulatory and political risk for US broadcasters. This could affect media companies' autonomy and reputation, influencing equity prices. The telecommunications sector may face indirect effects through regulation spillovers. However, the precise impact depends on enforcement actions and market reactions, which are not yet firm.",
+        "key_risks": [
+            "Escalation of regulatory actions against media outlets",
+            "Political polarization impacting market perception",
+            "Uncertainty over enforcement and legal challenges"
+        ],
+        "what_to_watch": [
+            "FCC policy updates and enforcement actions",
+            "Media company earnings and guidance",
+            "Political developments related to media regulation"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:19:00",
+        "headline": "Treasury market flashes sign of growing stagflation risks",
+        "source": "MarketWatch",
+        "summary": "A worrisome trading pattern in the roughly $30 trillion Treasury market points to concerns about the economy and inflation.",
+        "event_type": "macroeconomic",
+        "region": "United States",
+        "affected_sectors": [
+            "financials",
+            "consumer discretionary",
+            "utilities",
+            "energy"
+        ],
+        "affected_assets": [
+            "U.S. Treasury bonds",
+            "equities",
+            "gold",
+            "commodities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bearish for equities and long-duration bonds; bullish for inflation hedges like gold",
+        "medium_term_impact": "bearish to mixed as stagflation pressures may reduce corporate earnings growth while sustaining inflation concerns",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The Treasury market signals emerging stagflation risks, but it is unclear how widely this gloomy outlook is reflected across broader markets or asset prices at this stage.",
+        "confidence": "medium",
+        "reasoning": "Stagflation implies slower economic growth alongside persistent inflation, which typically suppresses equity valuations and bond prices. Treasury market patterns suggesting these risks often lead to increased demand for inflation protection and safe-haven assets like gold. However, the timing and extent of the market adjustment depend on evolving economic data and policy responses, creating uncertainty about immediate pricing.",
+        "key_risks": [
+            "Potential acceleration of inflation beyond expectations",
+            "Economic growth weakening more than currently anticipated",
+            "Monetary policy responses that may either exacerbate or alleviate stagflation conditions"
+        ],
+        "what_to_watch": [
+            "Inflation data releases",
+            "GDP growth indicators",
+            "Federal Reserve monetary policy signals",
+            "Treasury yield curve movements"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:11:00",
+        "headline": "I’m rethinking my retirement plan. How can I judge the best investments?",
+        "source": "MarketWatch",
+        "summary": "Overreliance on “past performance” can send you down the wrong path.",
+        "event_type": "other",
+        "region": "global",
+        "affected_sectors": [
+            "financials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "equities",
+            "bonds",
+            "retirement funds",
+            "mutual funds",
+            "ETFs"
+        ],
+        "market_direction": "uncertain",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The information provided is a general caution against relying on past performance and does not indicate a specific new event or change that would distinctly affect markets or pricing.",
+        "confidence": "low",
+        "reasoning": "The article highlights a behavioral finance insight about investment decision-making rather than a concrete event impacting the markets. Such commentary may influence investor sentiment gradually but lacks a clear direct causal mechanism to significantly move asset prices. The impact on equities, interest rates, or major asset classes is ambiguous without additional context on market conditions or investor reactions.",
+        "key_risks": [
+            "Potential shifts in investment behavior leading to portfolio reallocations",
+            "Increased investor caution reducing market appetite",
+            "Uncertainty around reaction magnitude and timing"
+        ],
+        "what_to_watch": [
+            "Changes in flow to retirement and mutual funds",
+            "Investor sentiment surveys regarding trust in historical performance",
+            "Any concurrent macroeconomic or policy developments influencing retirement planning"
+        ]
+    }
+]

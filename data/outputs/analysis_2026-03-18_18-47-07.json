@@ -1,0 +1,1379 @@
+[
+    {
+        "date": "2026-03-18 18:37:34",
+        "headline": "Public Storage Strikes $10.5B Deal for National Storage",
+        "source": "Bloomberg",
+        "summary": "Public Storage Corp. agreed to acquire National Storage Affiliates Trust in an all-stock deal worth about $10.5 billion, including debt, expanding the self-storage giant’s footprint across the US as the sector consolidates following a pandemic-era boom. National Storage gained as much as 32%. Liana Baker, US deals managing editor, joins Dani Burger on \"Bloomberg Deals.\" (Source: Bloomberg)",
+        "event_type": "corporate",
+        "region": "US",
+        "affected_sectors": [
+            "real estate",
+            "real estate investment trusts",
+            "financials"
+        ],
+        "affected_assets": [
+            "Public Storage shares",
+            "National Storage Affiliates Trust shares",
+            "REIT ETFs"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "positive for National Storage shares due to deal premium; neutral to modestly positive for Public Storage shares as deal expands presence",
+        "medium_term_impact": "potentially positive for self-storage REITs due to consolidation benefits, scale efficiencies, and sector growth; could slightly benefit broader real estate sector",
+        "is_priced_in": "no",
+        "priced_in_reason": "The significant 32% gain in National Storage shares indicates a market reaction post-announcement, suggesting the deal was not anticipated before the news.",
+        "confidence": "medium",
+        "reasoning": "The acquisition expands Public Storage's footprint and reinforces industry consolidation, which could improve operational efficiencies and pricing power in the self-storage sector. However, as this is an all-stock deal, potential dilution and integration risks temper the immediate bullishness on Public Storage shares. The event is positive for the real estate sector but limited mostly to specific REITs rather than broad market impact.",
+        "key_risks": [
+            "Integration challenges, potential dilution of Public Storage shares, regulatory scrutiny, and changes in self-storage demand post-pandemic."
+        ],
+        "what_to_watch": [
+            "Next earnings releases from Public Storage, debt levels post-deal, and broader self-storage sector performance."
+        ]
+    },
+    {
+        "date": "2026-03-18 18:31:12",
+        "headline": "Fed Leaves Rates Unchanged, Projects One Cut in 2026",
+        "source": "Bloomberg",
+        "summary": "The Federal Reserve leaves interest rates unchanged, but still expects one cut in 2026. The vote was 11-1 to hold the benchmark in a range of 3.5% to 3.75%. Bloomberg's Michael McKee has the decision.",
+        "event_type": "monetary_policy",
+        "region": "United States",
+        "affected_sectors": [
+            "financials",
+            "real_estate",
+            "consumer_discretionary",
+            "utilities"
+        ],
+        "affected_assets": [
+            "US Treasury bonds",
+            "equities",
+            "USD"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Equities might see a modest positive reaction on rate pause certainty; bond yields likely stable with slight downward pressure anticipating a future cut.",
+        "medium_term_impact": "Potential easing in monetary policy from a rate cut later in the year could support higher equity valuations, lower bond yields, and broader risk appetite; real estate and consumer discretionary could benefit.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "Market consensus may have anticipated a steady rate decision, but the clear projection of a cut in 2026 might not be fully reflected depending on evolving economic data and inflation expectations.",
+        "confidence": "medium",
+        "reasoning": "A stable rate decision removes immediate uncertainty, supporting risk assets modestly in the short term. The projection of a rate cut suggests the Fed is willing to ease later, which generally supports equities and bonds further out. However, the timing and magnitude of the cut remain uncertain, creating mixed signals across assets.",
+        "key_risks": [
+            "Economic data stronger than expected could delay or negate the forecasted cut.",
+            "Inflation pressures might keep rates elevated for longer than the Fed projects.",
+            "Geopolitical or financial shocks could override monetary policy signals."
+        ],
+        "what_to_watch": [
+            "Inflation and employment data releases over coming months.",
+            "Fed communication regarding timing and scale of rate cut.",
+            "Market reactions in bond yields and equity sectors sensitive to rates."
+        ]
+    },
+    {
+        "date": "2026-03-18 18:30:09",
+        "headline": "JPMorgan’s Michele Says Fed Sent ‘Don’t Worry About It’ Message",
+        "source": "Bloomberg",
+        "summary": "JPMorgan Investment Management’s Bob Michele said the Federal Reserve sent a “don’t worry about it” signal to markets spooked by surging oil prices and heightened geopolitical risk because of the war in Iran.",
+        "event_type": "monetary_policy",
+        "region": "United States",
+        "affected_sectors": [
+            "energy",
+            "financials",
+            "defense"
+        ],
+        "affected_assets": [
+            "crude oil",
+            "US government bonds",
+            "equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Equities may see some relief due to the Fed's calming message, while oil prices remain elevated amid geopolitical tensions. Bond yields could stabilize or fall as worries ease.",
+        "medium_term_impact": "If the geopolitical conflict persists, energy prices might remain high, potentially increasing inflation concerns, which could pressure interest rates and equity valuations. The Fed's stance suggests a willingness to support markets, but uncertainty remains.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The Fed's calming message indicates some acknowledgment of the risks, but the persistence and development of the Iran conflict and oil price trajectory remain uncertain, making it unclear if all risks are fully priced in.",
+        "confidence": "medium",
+        "reasoning": "The Fed signaling a ‘don’t worry about it’ message likely aims to reassure markets, which can support risk assets in the short term. However, surging oil prices and geopolitical tensions typically increase inflation and risk premia, creating potential headwinds. The balance of these forces creates a mixed outlook with uncertainty about how much is factored into prices.",
+        "key_risks": [
+            "Escalation of the Iran war worsening geopolitical risk",
+            "Sustained high oil prices increasing inflation and impacting consumer spending",
+            "Potential Fed policy shifts if inflation pressures materialize"
+        ],
+        "what_to_watch": [
+            "Developments in the Iran conflict and its impact on oil supply",
+            "Fed communications on inflation and monetary policy",
+            "Market reactions in oil prices, interest rates, and equity volatility"
+        ]
+    },
+    {
+        "date": "2026-03-18 18:25:42",
+        "headline": "Don't See A 'Credit Crunch': Lincoln Intl CEO",
+        "source": "Bloomberg",
+        "summary": "Lincoln International CEO Rob Brown joins Dani Burger on \"Bloomberg Deals.\" Chicago investment bank Lincoln International does valuations for about a third of all US private credit loans. Brown says the underlying data on private credit does not match the recent wave of negative headlines about the sector. (Source: Bloomberg)",
+        "event_type": "macroeconomic",
+        "region": "US",
+        "affected_sectors": [
+            "financials",
+            "private credit",
+            "banking"
+        ],
+        "affected_assets": [
+            "private credit loans",
+            "equities",
+            "credit markets"
+        ],
+        "market_direction": "bullish",
+        "short_term_impact": "moderate positive",
+        "medium_term_impact": "positive",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While negative headlines on private credit have proliferated, the CEO's data-based reassurance may not yet be fully reflected in market prices, introducing potential for a positive sentiment shift.",
+        "confidence": "medium",
+        "reasoning": "The CEO's statement directly challenges the narrative of a credit crunch in the US private credit market, suggesting underlying fundamentals are healthier than perceived. This could alleviate concerns about credit risk, supporting financial sector equities and credit markets. However, the extent of market pricing of negative sentiment is unclear, and the impact depends on the credibility and reach of this reassessment.",
+        "key_risks": [
+            "Persisting negative headlines and broader economic stress could override the CEO's assurances.",
+            "Private credit market opacity may limit investor confidence in the data.",
+            "Unexpected credit events could still trigger market volatility."
+        ],
+        "what_to_watch": [
+            "Further data releases on private credit performance.",
+            "Market reactions in financials and credit spreads.",
+            "Additional commentary from other credit market participants."
+        ]
+    },
+    {
+        "date": "2026-03-18 18:23:52",
+        "headline": "Fed Decision 'Doesn't Sync With the Dots,' JPMorgan's Michele Says",
+        "source": "Bloomberg",
+        "summary": "Bob Michele, JPMorgan Asset Management's global head of fixed income, reacts to the decision by the Federal Reserve's policy-setting Federal Open Market Committee to leave interest rates unchanged.",
+        "event_type": "monetary_policy",
+        "region": "United States",
+        "affected_sectors": [
+            "financials",
+            "real estate",
+            "consumer discretionary",
+            "technology"
+        ],
+        "affected_assets": [
+            "U.S. Treasuries",
+            "equities",
+            "dollar",
+            "corporate bonds"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Equities may show mixed reactions due to uncertainty about the Fed’s future path; bond yields may remain stable or move slightly depending on market interpretation.",
+        "medium_term_impact": "Potential for volatility persists as markets digest whether the Fed will tighten or remain accommodative; sectors sensitive to interest rates could see differentiated impacts.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The decision to hold rates steady was widely expected, but the disagreement expressed by a prominent market participant suggests uncertainty about future policy guidance, making it unclear if markets fully priced in the implications.",
+        "confidence": "medium",
+        "reasoning": "The Fed's decision to keep rates unchanged is a common market event, but the dissenting view from a leading fixed income expert indicates there might be a disconnect between official policy rhetoric and market expectations, creating ambiguous signals. This could cause mixed reactions in risk assets and bonds depending on evolving Fed commentary and economic data.",
+        "key_risks": [
+            "Fed signaling unexpected tightening or easing",
+            "Market misinterpretation of Fed guidance",
+            "Shifts in inflation or growth expectations"
+        ],
+        "what_to_watch": [
+            "Fed communications for clarity on future rate moves",
+            "Inflation and employment data releases",
+            "Market volatility in fixed income and equities"
+        ]
+    },
+    {
+        "date": "2026-03-18 18:15:50",
+        "headline": "Iran War May Delay Deal Timelines, Not Derail M&A, McMaster Says",
+        "source": "Bloomberg",
+        "summary": "War with Iran may slow the pace of dealmaking but it’s unlikely to dent overall M&A activity, according to Lazard Inc.’s global head of mergers and acquisitions.",
+        "event_type": "geopolitical",
+        "region": "Middle East",
+        "affected_sectors": [
+            "energy",
+            "defense",
+            "financials"
+        ],
+        "affected_assets": [
+            "equities",
+            "bond markets",
+            "oil"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bearish",
+        "medium_term_impact": "mixed",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While geopolitical tensions with Iran have been a concern, the specific skepticism about a derailment of M&A activity introduces some new nuance that markets might not have fully internalized yet.",
+        "confidence": "medium",
+        "reasoning": "Geopolitical conflicts in the Middle East typically increase uncertainty, leading to negative short-term equity performance, especially in sectors like energy and defense due to supply risks and potential military spending. However, Lazard’s statement that M&A activity will continue suggests a resilience in corporate activity supporting equities medium-term. Interest rates and bond markets may see volatility reflecting risk sentiment changes, but the overall M&A resilience could moderate negative impacts over time.",
+        "key_risks": [
+            "Escalation of conflict beyond current expectations; broader regional instability; unexpected economic sanctions affecting global markets."
+        ],
+        "what_to_watch": [
+            "Developments in Iran conflict severity; official M&A announcements and deal flow trends; oil price fluctuations."
+        ]
+    },
+    {
+        "date": "2026-03-18 18:05:29",
+        "headline": "Banking Sector M&A, Dealmaking For Regional Banks | Bloomberg Deals 3/18/2026",
+        "source": "Bloomberg",
+        "summary": "A weekly, midday program that delivers high-impact, editorially driven coverage of the most important corporate transactions shaping the global market. Today's guests: KBW President & CEO Tom Michaud, Key Institutional Bank President Randy Paine, McKinsey Senior Partner Amit Garg, Andreessen Horowitz General Partner Angela Strange, and Lincoln International CEO Rob Brown. (Source: Bloomberg)",
+        "event_type": "corporate",
+        "region": "global",
+        "affected_sectors": [
+            "financials",
+            "banking"
+        ],
+        "affected_assets": [
+            "bank equities",
+            "regional bank stocks",
+            "financial sector ETFs"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "positive",
+        "medium_term_impact": "mixed",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The summary does not specify any major surprise deals or shifts in M&A activity; it is a regular coverage program that may reflect ongoing trends rather than new shocks.",
+        "confidence": "medium",
+        "reasoning": "Bank sector M&A, especially among regional banks, often signals consolidation which can be positive for bank equities due to synergies and efficiency gains. In the short term, such dealmaking can lift sentiment in financial stocks. However, medium-term impact depends on deal scale, funding conditions, and integration success, making outcomes mixed. Without specific transaction details, it is unclear whether new developments have occurred beyond ongoing sector activity.",
+        "key_risks": [
+            "Potential regulatory challenges impacting deal approvals",
+            "Integration risks post-merger impacting profitability",
+            "Broader macroeconomic or interest rate environment affecting banking sector stability"
+        ],
+        "what_to_watch": [
+            "Announcements of major regional bank deals and valuations",
+            "Regulatory feedback or constraints on banking M&A",
+            "Interest rate movements affecting bank profitability"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:39:00",
+        "headline": "Wave of sports-betting scandals proves the need for an independent watchdog to protect a $165 billion market",
+        "source": "MarketWatch",
+        "summary": "As indictments mount, the gaming industry faces a trust deficit with fans and stock investors that only an integrity commissioner can fix.",
+        "event_type": "regulation",
+        "region": "uncertain",
+        "affected_sectors": [
+            "gaming",
+            "entertainment",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "gaming stocks",
+            "sports betting equities"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "Negative sentiment is likely to pressure gaming and sports betting equities due to trust concerns and ongoing legal issues.",
+        "medium_term_impact": "Potential regulatory reforms and the establishment of an independent watchdog could stabilize the sector but may increase compliance costs.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The article suggests ongoing indictments, but it is unclear if these issues have been fully reflected in stock prices given the evolving situation.",
+        "confidence": "medium",
+        "reasoning": "The scandals create reputational and regulatory risks, typically causing a decline in related equities. However, the market’s full reaction depends on the severity of indictments and regulatory responses which are currently uncertain.",
+        "key_risks": [
+            "Escalation of legal issues",
+            "Stricter regulatory environment",
+            "Prolonged loss of consumer trust"
+        ],
+        "what_to_watch": [
+            "Announcements of regulatory measures",
+            "Company earnings and guidance for compliance costs",
+            "Further indictments or legal developments"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:37:42",
+        "headline": "What's Eating Away at Inheritance Money",
+        "source": "Bloomberg",
+        "summary": "Paula Steele, director at John Lamb Hill Oldridge, talks about passing along an inheritance. She speaks to Bloomberg's Merryn Somerset Webb at an event for Bloomberg.com subscribers in London on March 18.",
+        "event_type": "other",
+        "region": "UK",
+        "affected_sectors": [
+            "financial services",
+            "wealth management",
+            "legal services"
+        ],
+        "affected_assets": [
+            "equities in wealth management firms",
+            "financial stocks"
+        ],
+        "market_direction": "uncertain",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The summary provides a discussion about inheritance passing but does not specify any policy changes, regulatory updates, or market-moving developments that would clearly influence pricing.",
+        "confidence": "low",
+        "reasoning": "The event centers around discussions of inheritance and its challenges, which is broad and lacks concrete details on any new regulations or economic changes impacting inheritance directly. Without specifics on tax changes, legal reforms, or significant shifts in wealth transfer dynamics, it is difficult to ascertain clear market impact. The coverage is focused on a specialized audience, suggesting limited immediate market influence.",
+        "key_risks": [
+            "Potential for future regulatory changes affecting inheritance taxes",
+            "Uncertainty around wealth transfer impacting consumer spending or investment patterns"
+        ],
+        "what_to_watch": [
+            "Announcements of policy or tax reforms related to inheritance",
+            "Financial performance updates from wealth management firms",
+            "Consumer sentiment regarding wealth and inheritance"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:23:03",
+        "headline": "Trump ‘Thrilled’ With FCC’s Carr Warning",
+        "source": "Bloomberg",
+        "summary": "President Donald Trump expressed strong approval of FCC Chairman Brendan Carr’s warning to broadcasters about potentially losing licenses if their news coverage does not 'course correct,' criticizing media outlets for their portrayal of the Iran war and accusing them of spreading Iranian disinformation.",
+        "event_type": "regulation",
+        "region": "United States",
+        "affected_sectors": [
+            "media",
+            "communications",
+            "technology"
+        ],
+        "affected_assets": [
+            "broadcast media stocks",
+            "tech stocks with media exposure",
+            "communication services ETFs"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Bearish for media stocks due to increased regulatory risk and uncertainty over FCC enforcement actions.",
+        "medium_term_impact": "Uncertain; potential for market stabilization if regulatory outcomes are clear, but increased risk to freedom of expression may weigh on broader communication sector valuations.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "There is limited information on whether investors had anticipated intensified regulatory scrutiny of media licenses linked to political content, making it unclear if this development was expected.",
+        "confidence": "medium",
+        "reasoning": "The FCC's warning introduces regulatory uncertainty into the media sector, potentially impacting broadcasters' operations and valuations. As the FCC is a key regulator of communication license holders, threats to licenses can lead to investor caution. Trump's vocal support likely intensifies the political dimension, which may further complicate market reactions. However, the actual implementation and scope of enforcement remain uncertain, which tempers impact clarity.",
+        "key_risks": [
+            "Escalation of regulatory actions against broadcasters",
+            "Political tensions affecting communication sector sentiment",
+            "Unintended consequences on media company valuations"
+        ],
+        "what_to_watch": [
+            "FCC's follow-up regulatory actions or clarifications",
+            "Market reactions in broadcast and communication stocks",
+            "Political developments related to media regulation"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:19:00",
+        "headline": "Treasury market flashes sign of growing stagflation risks",
+        "source": "MarketWatch",
+        "summary": "A worrisome trading pattern in the roughly $30 trillion Treasury market points to concerns about the economy and inflation.",
+        "event_type": "macroeconomic",
+        "region": "United States",
+        "affected_sectors": [
+            "financials",
+            "consumer discretionary",
+            "utilities",
+            "real estate"
+        ],
+        "affected_assets": [
+            "U.S. Treasury bonds",
+            "equities",
+            "commodities",
+            "inflation-linked securities"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "In the short term, equities may experience increased volatility and downward pressure as stagflation concerns prompt risk-off sentiment and bond yields rise.",
+        "medium_term_impact": "Medium term may see sustained pressure on equity valuations, especially growth-sensitive sectors; higher interest rates and inflation may weigh on corporate profits and consumer demand.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "It is unclear from the summary if the market has fully accounted for rising stagflation risks, as the signal is described as emerging from trading patterns rather than explicit economic data.",
+        "confidence": "medium",
+        "reasoning": "Stagflation combines slow economic growth with rising inflation, which typically undermines equity market performance while pushing bond yields higher and elevating inflation-linked assets. Treasury market signals hinting at these risks suggest increasing caution among investors. However, without more data on market positioning or economic forecasts, uncertainty remains whether this risk is fully priced in.",
+        "key_risks": [
+            "Potential for worsening economic slowdown combined with persistent inflation",
+            "Market overreacting to preliminary signals, causing excess volatility",
+            "Policy missteps by Federal Reserve in response to stagflation"
+        ],
+        "what_to_watch": [
+            "Future Treasuries yield curve movements and inflation breakevens",
+            "Economic growth indicators and inflation data releases",
+            "Federal Reserve policy statements and market commentary"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:11:00",
+        "headline": "I’m rethinking my retirement plan. How can I judge the best investments?",
+        "source": "MarketWatch",
+        "summary": "Overreliance on “past performance” can send you down the wrong path.",
+        "event_type": "other",
+        "region": "uncertain",
+        "affected_sectors": [
+            "financials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "equities",
+            "fixed income",
+            "mutual funds",
+            "ETFs"
+        ],
+        "market_direction": "uncertain",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The news discusses a general cautionary investment perspective rather than a specific market-moving event, making it unclear if any market shifts have been priced in.",
+        "confidence": "low",
+        "reasoning": "The event is an investor advisory note cautioning against relying on past performance as a guide for future investments. It does not indicate a specific market or economic development that would lead to immediate shifts in asset prices or sector performance. The advice could influence investor sentiment over time but its broad and general nature leaves the market impact uncertain in both short and medium terms.",
+        "key_risks": [
+            "Potential for increased investor skepticism could reduce trading volumes or delay investment decisions, but no direct economic or market catalyst is mentioned."
+        ],
+        "what_to_watch": [
+            "Any follow-up reports indicating changes in investor behavior or portfolio adjustments based on revised investment criteria."
+        ]
+    },
+    {
+        "date": "2026-03-18 17:09:46",
+        "headline": "UK Oil, Gas Lobby Group Urges Tax Reform to Reduce LNG Imports",
+        "source": "Bloomberg",
+        "summary": "Faster reform of the UK’s North Sea windfall tax could significantly cut reliance on LNG imports, the industry lobby group said, as war in the Middle East highlights energy supply vulnerabilities.",
+        "event_type": "regulation",
+        "region": "UK",
+        "affected_sectors": [
+            "energy",
+            "utilities"
+        ],
+        "affected_assets": [
+            "UK natural gas",
+            "LNG imports",
+            "oil and gas equities"
+        ],
+        "market_direction": "bullish",
+        "short_term_impact": "mixed",
+        "medium_term_impact": "bullish",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The urgency around tax reform and its timing is unclear, and the market may not fully reflect the potential for reduced LNG import reliance yet.",
+        "confidence": "medium",
+        "reasoning": "The call for faster tax reform by the UK oil and gas lobby suggests potential government incentives to boost domestic production, likely improving profitability for local producers and reducing reliance on costly LNG imports. In the short term, market reaction may be mixed due to uncertainty over the speed and details of reform. Medium term, increased domestic supply and energy security could benefit energy and utility sectors. However, geopolitical tensions driving LNG prices add complexity.",
+        "key_risks": [
+            "Delays or failure to implement tax reform",
+            "Continued volatility in Middle East impacting LNG prices",
+            "Uncertainty in government policy response"
+        ],
+        "what_to_watch": [
+            "UK government announcements regarding windfall tax reform",
+            "LNG import and price trends",
+            "Geopolitical developments in the Middle East"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:01:00",
+        "headline": "Lumentum’s new revenue forecast further fuels one of the market’s hottest stocks",
+        "source": "MarketWatch",
+        "summary": "The company is targeting a massive $2 billion quarterly revenue run rate within two years, driven by increasing demand for optical solutions for advanced AI workloads.",
+        "event_type": "earnings",
+        "region": "North America",
+        "affected_sectors": [
+            "technology",
+            "semiconductors",
+            "communications equipment"
+        ],
+        "affected_assets": [
+            "Lumentum stock",
+            "technology ETFs",
+            "semiconductor stocks"
+        ],
+        "market_direction": "bullish",
+        "short_term_impact": "Positive sentiment likely to drive share price higher and lift related tech stocks.",
+        "medium_term_impact": "Potential sustained growth in optical solutions and AI hardware demand could support continued sector outperformance.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The news reflects an upward revision in revenue outlook, but it is unclear how much of this new target was anticipated by the market before the announcement.",
+        "confidence": "medium",
+        "reasoning": "The substantial revenue forecast tied to AI-driven demand suggests strong growth potential for Lumentum and its sector peers. This can increase investor appetite for related technology equities. However, without clarity on prior expectations, it is uncertain to what extent this optimism is already reflected in current prices.",
+        "key_risks": [
+            "Execution risk in meeting aggressive revenue targets",
+            "Potential sector rotation away from high-growth stocks",
+            "Macroeconomic shifts impacting tech investment"
+        ],
+        "what_to_watch": [
+            "Lumentum's upcoming earnings reports for progress validation",
+            "Broader tech sector performance indicators",
+            "AI adoption trends and related tech hardware demand"
+        ]
+    },
+    {
+        "date": "2026-03-18 17:00:00",
+        "headline": "China’s middle class is quietly stockpiling cash — ‘shadow saving’ — and it could short-circuit the global economy",
+        "source": "MarketWatch",
+        "summary": "Households aren’t broke, the available data indicate. They’re just exhibiting a reluctance to spend.",
+        "event_type": "macroeconomic",
+        "region": "China",
+        "affected_sectors": [
+            "consumer discretionary",
+            "financials",
+            "real estate",
+            "technology"
+        ],
+        "affected_assets": [
+            "Chinese equities",
+            "Asian equities",
+            "Chinese yuan",
+            "global bond markets",
+            "commodities"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "Likely negative pressure on consumer discretionary equities and sectors reliant on household spending, with some cautious sentiment in broader Asian markets.",
+        "medium_term_impact": "Prolonged consumer saving behavior could slow economic growth in China, impacting global trade and commodity demand, potentially pressuring global equities and influencing interest rate expectations.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "There is no clear indication if market participants have fully priced in the impact of 'shadow saving' behavior; such gradual shifts in consumer demand often become visible only after sustained data trends.",
+        "confidence": "medium",
+        "reasoning": "A significant rise in household saving amid reluctance to spend can reduce consumption-led growth in China, which is a major driver of both domestic and global economic activity. This can translate into weaker revenues for consumer and technology sectors and dampened commodity demand, affecting related assets and equity markets. However, the full extent and permanence of this behavior remain uncertain, creating moderate confidence in the directional impact.",
+        "key_risks": [
+            "Data on actual saving rates and spending intentions might be incomplete or misinterpreted",
+            "Possible government stimulus or policy changes that could reverse spending reluctance",
+            "Global economic conditions that could either mitigate or exacerbate the impact"
+        ],
+        "what_to_watch": [
+            "Further data on Chinese household consumption and savings rates",
+            "Policy responses from Chinese authorities",
+            "Performance of consumer discretionary and technology sectors in China"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:55:00",
+        "headline": "Why Starbucks’ expensive revamp might not win over a younger crowd",
+        "source": "MarketWatch",
+        "summary": "Efforts such as adding comfier seats at Starbucks stores might not work with younger customers, RBC analysts say.",
+        "event_type": "corporate",
+        "region": "United States",
+        "affected_sectors": [
+            "consumer discretionary",
+            "retail"
+        ],
+        "affected_assets": [
+            "Starbucks stock",
+            "consumer discretionary equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bearish",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "There is no clear indication if the market has fully accounted for the potential failure of Starbucks' store revamp to attract younger customers.",
+        "confidence": "medium",
+        "reasoning": "The news signals potential challenges for Starbucks’ efforts to appeal to a key demographic, which may hurt near-term same-store sales growth and investor sentiment. This could pressure Starbucks stock and related consumer discretionary sectors in the short term. However, the medium-term impact is unclear since the company might adjust strategy or see effects vary by region or competitor moves. Broader market impact is limited given the specificity to one company’s initiative.",
+        "key_risks": [
+            "Starbucks’ failure to attract younger customers could reduce revenue growth",
+            "Potential negative sentiment spillover to other consumer discretionary stocks",
+            "Uncertainty about company’s ability to pivot strategy successfully"
+        ],
+        "what_to_watch": [
+            "Starbucks quarterly earnings for sales data and guidance",
+            "Consumer sentiment data among younger demographics",
+            "Competitive moves in the coffee/quick service retail sector"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:52:08",
+        "headline": "Bloomberg Surveillance 3/18/2026",
+        "source": "Bloomberg",
+        "summary": "Jonathan Ferro, Lisa Abramowicz and Annmarie Hordern speak daily with leaders and decision makers from Wall Street to Washington and beyond. No other program better positions investors and executives for the trading day.",
+        "event_type": "uncertain",
+        "region": "uncertain",
+        "affected_sectors": [],
+        "affected_assets": [],
+        "market_direction": "uncertain",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The summary does not provide any specific news or events but only describes the nature of the Bloomberg Surveillance program.",
+        "confidence": "low",
+        "reasoning": "The input lacks any concrete information about an event, policy change, or market movement. It describes a media program without mentioning any specific developments, making it impossible to evaluate market impact or sector effects.",
+        "key_risks": [
+            "No identifiable risks due to lack of event information."
+        ],
+        "what_to_watch": [
+            "Await specific news or announcements from the program that could impact markets."
+        ]
+    },
+    {
+        "date": "2026-03-18 16:49:56",
+        "headline": "Wheat Jumps as Iran War, Wintry Weather Stoke Inflation Concerns",
+        "source": "Bloomberg",
+        "summary": "Wheat was climbing as the war in Iran continued to push up oil prices, prompting worries that farmers could cut back on sowing due to soaring costs for fuel and fertilizer.",
+        "event_type": "geopolitical",
+        "region": "Middle East",
+        "affected_sectors": [
+            "agriculture",
+            "energy",
+            "commodities",
+            "consumer staples"
+        ],
+        "affected_assets": [
+            "wheat",
+            "crude oil",
+            "fertilizer stocks",
+            "agricultural equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bullish on wheat and energy commodities, bearish on cost-sensitive agricultural equities",
+        "medium_term_impact": "bearish on equities due to inflationary pressure and input cost increases; bullish on commodities and inflation hedges",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While ongoing war and weather concerns have likely influenced prices, the extent of planting reduction risks and sustained inflation impact remain uncertain.",
+        "confidence": "medium",
+        "reasoning": "The Iran war is pushing oil prices higher which increases fuel and fertilizer costs, critical inputs for farming, leading to anticipated lower wheat sowing. This drives up wheat prices due to expected supply constraints. Energy and fertilizer sectors may see gains; however, agricultural producers could face margin pressures, weighing on equities. Inflation concerns could affect interest rates and broader markets, but the full impact depends on duration and severity of the conflict and weather conditions.",
+        "key_risks": [
+            "Escalation or resolution of Iran war",
+            "Severity and persistence of adverse weather",
+            "Central bank responses to inflation concerns"
+        ],
+        "what_to_watch": [
+            "Oil price trends",
+            "Weather and crop condition reports",
+            "Central bank communication on inflation"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:46:22",
+        "headline": "Sand-and-Gravel Firm Is the Big Winner of Trump's Immigration Spend",
+        "source": "Bloomberg",
+        "summary": "Fisher Sand & Gravel embraced the MAGA immigration agenda early on and has won more than $8 billion in government contracts since July. Sophie Alexander explains. (Source: Bloomberg)",
+        "event_type": "macroeconomic",
+        "region": "United States",
+        "affected_sectors": [
+            "materials",
+            "construction",
+            "infrastructure"
+        ],
+        "affected_assets": [
+            "Fisher Sand & Gravel stock",
+            "construction materials equities",
+            "government contract-related assets"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "positive for Fisher Sand & Gravel and related contractors due to increased contracts; limited broader market impact",
+        "medium_term_impact": "could support the materials/construction sector if government spending on immigration infrastructure continues or expands; uncertain broader equity market impact",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The market may have priced in some government spending in infrastructure, but the specific scale of $8 billion in contracts to this firm and the political alignment aspect may not be fully reflected.",
+        "confidence": "medium",
+        "reasoning": "Government contract awards often boost the targeted company's share price and related sectors. The MAGA immigration agenda and large contract size suggest significant revenue growth for Fisher Sand & Gravel. However, the broader market implications are less clear without information on overall spending scale or policy sustainability.",
+        "key_risks": [
+            "Policy reversal or shifts in immigration spending",
+            "Dependence on continued government contracts",
+            "Limited spillover effects beyond the materials sector"
+        ],
+        "what_to_watch": [
+            "Further government contract announcements",
+            "Changes in immigration or infrastructure policy",
+            "Fisher Sand & Gravel earnings and contract updates"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:46:00",
+        "headline": "Attack on key Iran gas field marks escalation of conflict, lifting global oil prices by 5%",
+        "source": "MarketWatch",
+        "summary": "Oil prices jumped Wednesday despite the Trump administration announcing it will issue a temporary waiver on a law known as the Jones Act.",
+        "event_type": "geopolitical",
+        "region": "Middle East",
+        "affected_sectors": [
+            "energy",
+            "materials",
+            "industrials"
+        ],
+        "affected_assets": [
+            "crude oil",
+            "natural gas",
+            "oil & gas equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bullish for energy commodities and related equities, bearish for broader equities due to risk aversion",
+        "medium_term_impact": "uncertain; depends on conflict duration and regional stability",
+        "is_priced_in": "no",
+        "priced_in_reason": "The sudden 5% jump in oil prices indicates the market is reacting to new information and the escalation was not anticipated.",
+        "confidence": "medium",
+        "reasoning": "The attack represents a direct geopolitical risk to a major energy supply source, causing an immediate spike in oil prices. Energy sector equities typically benefit from higher oil prices, while broader equities may face pressure due to increased geopolitical risk and potential inflationary pressures. The Trump administration's waiver of the Jones Act is less influential on oil prices compared to the geopolitical escalation, leaving overall oil prices primarily dictated by supply concerns from Iran. The medium-term impact is unclear as it depends on how the conflict evolves and whether the disruption is contained or spreads.",
+        "key_risks": [
+            "Escalation of conflict leading to prolonged supply disruptions",
+            "Broader geopolitical instability affecting global markets",
+            "Potential retaliatory actions impacting other key supply routes"
+        ],
+        "what_to_watch": [
+            "Duration and scale of Iran conflict escalation",
+            "Oil supply responses from other producers",
+            "Global risk sentiment and inflation expectations"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:45:34",
+        "headline": "Fed Cites Uncertain War Impact as It Leaves Rates Unchanged",
+        "source": "Bloomberg",
+        "summary": "Jerome Powell Photographer: Al Drago/Bloomberg",
+        "event_type": "monetary_policy",
+        "region": "United States",
+        "affected_sectors": [
+            "financials",
+            "defense",
+            "energy",
+            "industrials"
+        ],
+        "affected_assets": [
+            "U.S. equities",
+            "U.S. Treasury bonds",
+            "gold",
+            "oil"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Volatility expected as markets digest the Fed's cautious stance amid war uncertainties; equities may see pressure due to geopolitical risk, bonds may stabilize with unchanged rates.",
+        "medium_term_impact": "Uncertainty around war impact may keep interest rates on hold or influence future tightening/loosening; risk assets may experience mixed performance depending on war developments and economic data.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While markets often anticipate Fed rate decisions, the added war uncertainty increases unpredictability about future policy moves, making it unclear if all risks are fully priced.",
+        "confidence": "medium",
+        "reasoning": "The Fed's decision to keep rates unchanged signals a cautious approach likely due to external geopolitical risks, which introduces uncertainty into market expectations. This directly impacts interest rate-sensitive assets like bonds and sectors sensitive to geopolitical tensions such as defense and energy. Equity markets may reflect a balance between relief over stable rates and concern about the uncertain war impact.",
+        "key_risks": [
+            "Escalation of the war increasing economic and market uncertainty",
+            "Unexpected Fed policy shifts in response to evolving conditions",
+            "Market overreaction to geopolitical news causing volatility"
+        ],
+        "what_to_watch": [
+            "Further Fed communications on war-related economic impact",
+            "Developments in the geopolitical situation",
+            "Economic data releases indicating inflation and growth trajectory"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:42:27",
+        "headline": "Spinoff Stocks Beat the S&P 500 While Conglomerate Shares Fall Behind",
+        "source": "Bloomberg",
+        "summary": "Pared down spinoffs are having a renaissance as the pace of their stock gains against multi-industry companies quickens. That’s led even the parent of the New York Rangers and Knicks to weigh a breakup.",
+        "event_type": "corporate",
+        "region": "United States",
+        "affected_sectors": [
+            "consumer discretionary",
+            "financials",
+            "industrials"
+        ],
+        "affected_assets": [
+            "equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Positive for spinoff equities and negative for conglomerate equities due to market rotation.",
+        "medium_term_impact": "Potentially positive if breakup trend continues, improving valuation clarity, but uncertain due to execution risks.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While some spinoffs have already outperformed, it is unclear if the broader market has fully anticipated further breakups or the trend's sustainability.",
+        "confidence": "medium",
+        "reasoning": "The article highlights increased investor appetite for focused spinoff stocks versus diversified conglomerates, which usually trade at a discount. This can lead to a revaluation divergence benefitting pure-play entities. However, the impact depends on ongoing corporate actions and broader market conditions. The mention of a specific parent company considering breakup signals potential near-term catalysts. Effects on interest rates and other major asset classes are unclear from the data provided.",
+        "key_risks": [
+            "Execution risk of proposed breakups",
+            "Market sentiment reversal",
+            "Broader economic or macro shocks that derail equity rotations"
+        ],
+        "what_to_watch": [
+            "Announcements of new spinoffs or breakups",
+            "Performance divergence between spinoffs and conglomerates",
+            "Sector rotation trends in equity markets"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:22:00",
+        "headline": "Swarmer’s stock surges 1,100% in two days, underscoring fervent demand for drones",
+        "source": "MarketWatch",
+        "summary": "Defense-technology stocks have been hot in recent months, and now investors are pouring into Swarmer shares following this week’s IPO.",
+        "event_type": "corporate",
+        "region": "global",
+        "affected_sectors": [
+            "defense",
+            "technology",
+            "aerospace"
+        ],
+        "affected_assets": [
+            "Swarmer stock",
+            "defense technology equities"
+        ],
+        "market_direction": "bullish",
+        "short_term_impact": "sharp increase in defense technology equities, particularly drone-related companies",
+        "medium_term_impact": "potential sustained interest in drone and defense technology sectors, possibly encouraging related companies' valuations",
+        "is_priced_in": "no",
+        "priced_in_reason": "The IPO surge indicates this is a new event that has not been previously reflected in market prices.",
+        "confidence": "medium",
+        "reasoning": "The significant rally in Swarmer’s stock price post-IPO highlights strong investor demand for drone technology, signaling bullish sentiment in the defense technology sector. This enthusiasm could spur increased investment and valuations in related equities. However, sustainability of the surge and the broader impact on interest rates or other major asset classes remains uncertain without further data.",
+        "key_risks": [
+            "Potential overvaluation leading to correction",
+            "Sector-specific regulatory risks",
+            "Dependence on government defense budgets"
+        ],
+        "what_to_watch": [
+            "Swarmer’s stock price trend",
+            "Broader defense tech sector performance",
+            "Government spending on defense and drone technology"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:19:54",
+        "headline": "Alex Rodriguez: MLB Needs to Act on World Baseball Classic’s Momentum",
+        "source": "Bloomberg",
+        "summary": "\"[Baseball] is changing for the better.\" Alex Rodriguez and Jason Kelly discuss the World Baseball Classic and how the MLB should capitalize on the momentum leading into what Rodriguez calls “the most important season in the history of the sport.” (Source: Bloomberg)",
+        "event_type": "other",
+        "region": "US",
+        "affected_sectors": [
+            "media",
+            "entertainment",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "MLB-related equities",
+            "sports media stocks",
+            "advertising-related equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "potentially bullish for MLB and related entertainment equities if momentum translates into increased viewership and revenue",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The information focuses on future prospects and advice rather than concrete new developments or financial results, so it is unclear if the market has already priced in expectations around the World Baseball Classic’s momentum.",
+        "confidence": "low",
+        "reasoning": "The statement is largely promotional and optimistic about baseball's future without specific financial or operational data indicating clear market impact. While increased momentum in a major sports league can enhance revenues and media rights, the link to equity or interest rate movements is indirect and uncertain.",
+        "key_risks": [
+            "Failure of MLB to capitalize on momentum; broader economic conditions affecting consumer spending on sports; competitor entertainment options"
+        ],
+        "what_to_watch": [
+            "MLB attendance and viewership trends during the upcoming season; media rights deals announcements; sponsorship and advertising revenue reports"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:13:31",
+        "headline": "Brazil Treasury Extends Record Intervention as Volatility Surges",
+        "source": "Bloomberg",
+        "summary": "Brazil’s Treasury is stepping into markets for a third straight day, counting on a record intervention to contain volatility triggered by a surge in oil prices amid escalating tensions around the war in Iran.",
+        "event_type": "macroeconomic",
+        "region": "Latin America",
+        "affected_sectors": [
+            "energy",
+            "financials",
+            "commodities"
+        ],
+        "affected_assets": [
+            "Brazilian equities",
+            "Brazilian bonds",
+            "crude oil"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Increased volatility with potential downward pressure on Brazilian equities and bonds due to market uncertainty and risk aversion; higher crude oil prices could benefit energy sector globally.",
+        "medium_term_impact": "If interventions succeed, stabilization in Brazilian financial markets may follow, but ongoing geopolitical tensions in Iran could keep oil prices elevated, sustaining inflation risks and impacting interest rates.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While the Treasury's repeated interventions indicate recognized market stress, it's unclear to what extent elevated oil prices and geopolitical risks have already been factored into Brazilian and global markets.",
+        "confidence": "medium",
+        "reasoning": "The surge in oil prices linked to geopolitical tension increases uncertainty and inflationary pressures, which typically depress emerging market equities and bonds but boost energy sector assets. Brazil’s active treasury intervention suggests the market stress is acute but the success of these measures is uncertain, creating mixed signals. The impact on interest rates may depend on central bank responses to inflation and fiscal stability concerns.",
+        "key_risks": [
+            "Escalation of Iran conflict worsening oil supply disruptions",
+            "Failure of Brazil's interventions leading to market disorder",
+            "Rising inflation forcing tighter monetary policy in Brazil"
+        ],
+        "what_to_watch": [
+            "Further developments in Iran conflict and oil supply dynamics",
+            "Brazil Treasury and central bank policy announcements",
+            "Market volatility and Brazilian bond yield movements"
+        ]
+    },
+    {
+        "date": "2026-03-18 16:13:00",
+        "headline": "The true value of Kalshi’s ‘$1 billion’ March Madness prize? To you, 8 cents.",
+        "source": "MarketWatch",
+        "summary": "The odds of picking a perfect bracket are somewhere around 6.5 billion to 1.",
+        "event_type": "other",
+        "region": "US",
+        "affected_sectors": [
+            "gaming",
+            "entertainment",
+            "technology"
+        ],
+        "affected_assets": [
+            "Kalshi shares (if public)",
+            "equities in gaming and tech sectors"
+        ],
+        "market_direction": "uncertain",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "uncertain",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "There is insufficient information on market awareness or investor sentiment regarding this prize offering; its actual valuation compared to the advertised prize might be known but its direct impact on markets is unclear.",
+        "confidence": "low",
+        "reasoning": "The event relates to the perceived value of a large promotional prize linked to an extremely unlikely betting outcome, which is unlikely to materially affect broad market sentiment or asset prices. The market impact on equities or interest rates from this event is limited due to the speculative nature and the tiny expected value (8 cents). There is insufficient linkage to broader economic or corporate fundamentals.",
+        "key_risks": [
+            "Potential misinterpretation of prize value affecting consumer behavior; regulatory scrutiny on betting platforms."
+        ],
+        "what_to_watch": [
+            "Any announcements on changes in regulation of betting platforms or significant shifts in participation levels."
+        ]
+    },
+    {
+        "date": "2026-03-18 16:02:38",
+        "headline": "Saudi Arabia Has Revived Half Its Oil Exports Via Hormuz Bypass",
+        "source": "Bloomberg",
+        "summary": "Saudi Arabia has already ramped up its oil exports to more than half of normal levels despite the disruptions from the Iran war, an early sign of success for the kingdom’s ambitious contingency plan to bypass the Strait of Hormuz.",
+        "event_type": "geopolitical",
+        "region": "Middle East",
+        "affected_sectors": [
+            "energy",
+            "commodities",
+            "transportation"
+        ],
+        "affected_assets": [
+            "crude oil",
+            "energy stocks",
+            "oil tanker shipping stocks"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bearish for crude oil prices due to increased supply despite geopolitical tensions",
+        "medium_term_impact": "mixed with potential stabilization in oil markets if Saudi Arabia maintains export flow via the bypass",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While the Iran war and Hormuz disruptions were likely anticipated, the successful bypass and rapid export recovery may not be fully factored into current market pricing.",
+        "confidence": "medium",
+        "reasoning": "The reopening of Saudi oil exports through an alternative route alleviates immediate supply risks, potentially putting downward pressure on oil prices. However, ongoing regional tensions maintain uncertainty, which may keep markets cautious. The success of the bypass plan suggests some resilience but does not completely negate geopolitical risk premiums.",
+        "key_risks": [
+            "Renewed conflict in the region disrupting exports again",
+            "Technical or logistical challenges in maintaining bypass capacity",
+            "Global demand fluctuations affecting oil pricing"
+        ],
+        "what_to_watch": [
+            "Further updates on the volume of oil exports via the bypass",
+            "Iran war developments",
+            "Oil inventory and price trends globally"
+        ]
+    },
+    {
+        "date": "2026-03-18 15:58:00",
+        "headline": "‘I’m so screwed’: How can I afford to care for a mom with dementia and send my teen to college?",
+        "source": "MarketWatch",
+        "summary": "You don’t have to lose everything — not your savings or your wits — when you become a caregiver.",
+        "event_type": "macroeconomic",
+        "region": "United States",
+        "affected_sectors": [
+            "healthcare",
+            "financials",
+            "consumer discretionary",
+            "education"
+        ],
+        "affected_assets": [
+            "equities",
+            "long-term bonds",
+            "healthcare stocks"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "uncertain",
+        "medium_term_impact": "bearish",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The challenges of caregiving and college affordability are ongoing structural issues. No specific new policy or economic shock is indicated, so pricing is uncertain.",
+        "confidence": "medium",
+        "reasoning": "The financial strain highlighted in the article reflects growing pressures on household finances related to elder care and education costs. This can depress consumer spending in discretionary sectors and increase demand for healthcare services and financial products. Interest rates might see varied impacts due to potential shifts in household savings behavior and longer-term economic growth concerns. However, without a clear new catalyst or policy shift, market impact is ambiguous in the short term but could weigh on consumer-facing equities and credit-sensitive assets in the medium term.",
+        "key_risks": [
+            "Rising elder care and education costs may reduce consumer discretionary spending",
+            "Potential increased demand for healthcare and insurance products",
+            "Uncertainty about policy responses or economic conditions affecting affordability"
+        ],
+        "what_to_watch": [
+            "Policy developments around healthcare and education financing",
+            "Consumer spending and savings rates data",
+            "Earnings in healthcare and financial sectors"
+        ]
+    },
+    {
+        "date": "2026-03-18 15:57:41",
+        "headline": "Goldman Tells Dealmakers Not to Wait for Perfection in M&A Chase",
+        "source": "Bloomberg",
+        "summary": "Goldman Sachs Group Inc. bankers say companies can’t afford to wait out the latest wave of volatility gripping markets to pursue strategic mergers and acquisitions.",
+        "event_type": "corporate",
+        "region": "global",
+        "affected_sectors": [
+            "financials",
+            "industrials",
+            "technology",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "equities",
+            "corporate bonds",
+            "M&A deal flow related assets"
+        ],
+        "market_direction": "bullish",
+        "short_term_impact": "An increase in M&A activity could boost equity valuations, especially in sectors targeted for consolidation or strategic growth.",
+        "medium_term_impact": "Sustained M&A momentum typically supports higher corporate earnings expectations and can pressure credit spreads tighter due to investment grade or leveraged financing.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The market may have partially priced in elevated volatility but Goldman’s push for urgency in deal-making might accelerate M&A beyond current expectations.",
+        "confidence": "medium",
+        "reasoning": "Goldman Sachs' message encourages dealmakers to act despite market volatility, which can catalyze M&A activity. This tends to boost equity markets as strategic acquisitions drive growth and synergies, and may increase demand for credit markets to finance deals. However, without details on volume or scale, the overall market impact remains somewhat uncertain.",
+        "key_risks": [
+            "Persisting or intensifying market volatility could delay deal closings or reduce appetite; regulatory hurdles in M&A deals; potential overvaluation risks."
+        ],
+        "what_to_watch": [
+            "M&A volume announcements, sector-specific deal news, corporate credit spreads, equity market reaction to deal activity."
+        ]
+    },
+    {
+        "date": "2026-03-18",
+        "headline": "Wall Street Looking to Offload Billions of Dollars of Debt Backing Buyouts",
+        "source": "Bloomberg",
+        "summary": "War raging. Oil over $100. Inflation poised to accelerate. Leveraged finance bankers have been here before.",
+        "event_type": "macroeconomic",
+        "region": "United States",
+        "affected_sectors": [
+            "financials",
+            "energy",
+            "industrials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "high yield bonds",
+            "leveraged loans",
+            "equities",
+            "crude oil"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "Likely elevated volatility in credit markets with spreads widening, pressure on leveraged loans and high yield bonds. Equities, especially cyclical and consumer discretionary, may experience declines due to growth and margin concerns.",
+        "medium_term_impact": "Persistent inflation and high oil prices could weigh on economic growth, keeping interest rates higher and maintaining credit risk premiums. This may result in sustained pressure on risky assets and sluggish equity performance.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While leveraged finance bankers acknowledging a repeat of past crises suggests some awareness, the rapid escalation of geopolitical risks, high oil prices, and inflation trajectory introduce significant uncertainty about full market pricing.",
+        "confidence": "medium",
+        "reasoning": "The combination of geopolitical conflict, elevated oil prices, and accelerating inflation historically contributes to increased borrowing costs and credit risk. Banks seeking to offload large amounts of debt suggest stress in leveraged finance markets, which can spill over to equities and fixed income through tightening credit conditions. However, degree of market pricing is unclear given combination of factors.",
+        "key_risks": [
+            "Escalation of geopolitical conflict worsening risk sentiment",
+            "Further spikes in oil prices exacerbating inflation",
+            "Potential for rapid devaluation of leveraged debt assets leading to broader financial stress"
+        ],
+        "what_to_watch": [
+            "Credit spreads and defaults in leveraged finance markets",
+            "Central bank interest rate actions and inflation reports",
+            "Equity market volatility and sector performance, especially financials and consumer discretionary"
+        ]
+    },
+    {
+        "date": "2026-03-18 15:19:54",
+        "headline": "Stracke Says Pimco Avoiding 'Pretty Bad’ Private Credit Loans",
+        "source": "Bloomberg",
+        "summary": "Pimco President Christian Stracke says the company is staying away from loans being put up for sale amid the tumult in the $1.8 trillion private credit market during an interview on \"Bloomberg Open Interest.\"",
+        "event_type": "macroeconomic",
+        "region": "global",
+        "affected_sectors": [
+            "financials",
+            "credit markets",
+            "private equity"
+        ],
+        "affected_assets": [
+            "private credit",
+            "corporate bonds",
+            "leveraged loans",
+            "equities"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "Increased volatility and risk aversion in credit markets and for financial sector equities due to concerns over loan quality.",
+        "medium_term_impact": "Potential tightening in credit availability could weigh on corporate financing and economic growth, pressuring risk assets and interest rates depending on central bank responses.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The statement indicates rising distress in private credit loans, but the extent of market awareness and the incorporation of these risks into asset prices is unclear from the summary.",
+        "confidence": "medium",
+        "reasoning": "The avoidance of 'pretty bad' loans by a major credit investor like Pimco signals significant credit quality concerns that typically increase risk premiums and reduce appetite for risk assets. This can depress financial sector stocks and elevate spreads in credit markets. However, the overall pricing of this risk depends on the broader market's current exposure and recent developments in private credit, which is not fully detailed here.",
+        "key_risks": [
+            "Escalation of private credit market turmoil spreading to public credit markets.",
+            "Potential liquidity strains in credit markets if many lenders avoid riskier loans.",
+            "Uncertainty about central bank responses affecting interest rates and credit conditions."
+        ],
+        "what_to_watch": [
+            "Credit spreads and default rates in private and leveraged loan markets.",
+            "Financial sector equity performance and earnings updates.",
+            "Central bank commentary related to credit market conditions."
+        ]
+    },
+    {
+        "date": "2026-03-18 14:54:52",
+        "headline": "Private Credit Market Not in Crisis, Pimco's Stracke Says",
+        "source": "Bloomberg",
+        "summary": "Pimco President Christian Stracke says there's a \"cooling\" in the private credit market but it's not an extreme crisis during an interview on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+        "event_type": "macroeconomic",
+        "region": "global",
+        "affected_sectors": [
+            "financials",
+            "credit markets",
+            "private equity",
+            "corporate finance"
+        ],
+        "affected_assets": [
+            "private credit",
+            "corporate bonds",
+            "leveraged loans",
+            "equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "slight caution in credit-sensitive assets but limited sell-off",
+        "medium_term_impact": "potential stabilization and selective improvement if private credit conditions normalize",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "Market participants may have already factored in the cooling trend, but the absence of a crisis could ease immediate fears; the degree to which this is reflected in prices is not explicit.",
+        "confidence": "medium",
+        "reasoning": "The statement indicates some stress in the private credit market but explicitly denies an extreme crisis, which suggests a moderate market reaction. This is likely to cause cautious sentiment in credit and equities sectors linked to credit availability. However, without signs of worsening conditions, markets may avoid sharp sell-offs. Uncertainty remains about how much the market had anticipated this development.",
+        "key_risks": [
+            "Private credit sector deterioration could accelerate unexpectedly",
+            "Contagion into broader credit markets if conditions worsen",
+            "Potential tightening of corporate financing terms impacting earnings"
+        ],
+        "what_to_watch": [
+            "Private credit market performance and lending standards",
+            "Corporate bond spreads and default rates",
+            "Central bank and regulatory comments on credit conditions"
+        ]
+    },
+    {
+        "date": "2026-03-18 14:42:08",
+        "headline": "Traders Bet on Two ECB Hikes This Year as Energy Prices Jump",
+        "source": "Bloomberg",
+        "summary": "Traders are fully pricing two interest-rate hikes from the European Central Bank this year, as an attack on Iranian gas assets revives fears of an inflation spike.",
+        "event_type": "macroeconomic",
+        "region": "Europe",
+        "affected_sectors": [
+            "energy",
+            "financials",
+            "utilities",
+            "industrials"
+        ],
+        "affected_assets": [
+            "European equities",
+            "euro",
+            "government bonds",
+            "energy commodities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Bearish for energy equities due to supply concerns; volatile energy prices drive market uncertainty. Financial sector may initially react positively on interest rate hike expectations.",
+        "medium_term_impact": "Higher interest rates could pressure equities broadly but benefit financials; persistent inflation fears could sustain energy sector volatility and influence bond yields upward.",
+        "is_priced_in": "yes",
+        "priced_in_reason": "Traders are already fully pricing in two ECB rate hikes, suggesting markets have anticipated the tightening monetary policy linked to inflation concerns.",
+        "confidence": "medium",
+        "reasoning": "The link between the attack on gas assets and inflation fears plausibly drives expectations of ECB hikes, impacting energy prices and policy outlooks. While rate hikes are priced in, the direct geopolitical shock adds uncertainty especially to energy markets and inflation expectations. The broad market impact depends on the persistence of inflation and ECB actions.",
+        "key_risks": [
+            "Escalation of geopolitical conflict in the Middle East affecting energy supply",
+            "Unexpected ECB policy changes beyond market expectations",
+            "Energy price volatility leading to inflation surprises"
+        ],
+        "what_to_watch": [
+            "Further developments in Middle East energy infrastructure security",
+            "ECB communications and policy guidance updates",
+            "European inflation data and bond yields movements"
+        ]
+    },
+    {
+        "date": "2026-03-18 14:18:49",
+        "headline": "Bitcoin Retreats From Six-Week High Amid Iran War Tensions",
+        "source": "Bloomberg",
+        "summary": "Bitcoin pulled back from a six-week high after escalating tensions in Iran triggered a wider risk-off move across global markets.",
+        "event_type": "geopolitical",
+        "region": "Middle East",
+        "affected_sectors": [
+            "energy",
+            "defense",
+            "financials",
+            "technology"
+        ],
+        "affected_assets": [
+            "bitcoin",
+            "equities",
+            "government bonds",
+            "oil"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "Increased geopolitical tension leads to risk-off sentiment causing a retreat in risk assets including bitcoin and equities, while safe-haven assets like government bonds may see inflows.",
+        "medium_term_impact": "If tensions escalate further, energy prices could rise due to Middle Eastern instability, supporting energy sector equities but weighing on broader markets. Continued uncertainty may pressure equities and maintain volatility in cryptocurrencies.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The information does not specify how much of the Iran tensions were anticipated or reflected in current prices prior to this pullback in bitcoin and wider markets.",
+        "confidence": "medium",
+        "reasoning": "Escalating geopolitical tensions typically trigger risk-off behavior impacting risk assets negatively and boosting safe havens. The pullback in bitcoin from a recent high amid these tensions aligns with this pattern. However, the extent to which the market had already priced in these developments is unclear, creating moderate uncertainty.",
+        "key_risks": [
+            "Further escalation in Iran could deepen risk aversion",
+            "Volatility in cryptocurrency markets linked to geopolitical events",
+            "Potential rise in oil prices impacting inflation and interest rates"
+        ],
+        "what_to_watch": [
+            "Developments in Iran conflict",
+            "Market reaction in energy prices and bond yields",
+            "Volatility trends in bitcoin and equities"
+        ]
+    },
+    {
+        "date": "2026-03-18 13:45:00",
+        "headline": "Bank of Canada Holds Rates, Looks Through Near-Term Oil Risk",
+        "source": "Bloomberg",
+        "summary": "The Bank of Canada held interest rates steady, saying it would “look through” the Middle East war’s immediate inflation impact as it kept focus on downside growth risks.",
+        "event_type": "monetary_policy",
+        "region": "Canada",
+        "affected_sectors": [
+            "financials",
+            "energy",
+            "commodities",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "government bonds",
+            "Canadian dollar",
+            "oil prices",
+            "Canadian equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "bearish",
+        "medium_term_impact": "mixed",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "The BoC's decision to hold rates despite near-term inflation risks suggests partial market anticipation, but uncertainty about the ongoing geopolitical impact and growth risks leaves pricing unclear.",
+        "confidence": "medium",
+        "reasoning": "The BoC’s choice to keep rates unchanged while downplaying inflation pressures from the Middle East conflict indicates a focus on economic weakness rather than immediate inflation, which typically weighs on interest-rate sensitive sectors and the currency short term. Energy and commodity sectors may see volatility due to oil price exposure, while bonds and equities could react variably depending on growth expectations. The medium-term impact remains mixed due to the unresolved geopolitical situation and growth outlook.",
+        "key_risks": [
+            "Escalation of Middle East conflict",
+            "Unexpected inflation spikes",
+            "Economic growth deterioration"
+        ],
+        "what_to_watch": [
+            "Further BoC communications on inflation and growth",
+            "Oil price developments",
+            "Canadian economic data releases"
+        ]
+    },
+    {
+        "date": "2026-03-18 12:07:19",
+        "headline": "US Stocks Fall as Fed Holds Rates Amid Escalating Iran War",
+        "source": "Bloomberg",
+        "summary": "US stocks held onto losses Wednesday after the Federal Reserve left interest rates unchanged and said economic uncertainty remains elevated amid an escalating Iran conflict and higher-than-expected inflation data.",
+        "event_type": "macroeconomic",
+        "region": "US",
+        "affected_sectors": [
+            "energy",
+            "defense",
+            "financials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "US equities",
+            "US government bonds",
+            "crude oil"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "In the short term, US equities are likely to face continued downward pressure due to uncertainty around inflation, Fed rate policy, and geopolitical risks related to the Iran conflict. Energy prices may rise, benefiting energy sector stocks while increasing input costs for others.",
+        "medium_term_impact": "Medium term, the market may remain volatile as the Fed’s hold on rates amid persistent inflation and geopolitical tension creates an uncertain growth and inflation outlook. Higher risk premiums could sustain pressure on equities and keep bond yields elevated.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "While the Fed’s decision to hold rates was anticipated, the escalation in the Iran conflict and its potential prolonged impact adds a new layer of uncertainty that may not be fully reflected in current market prices.",
+        "confidence": "medium",
+        "reasoning": "The combination of a Fed hold despite inflationary concerns and geopolitical escalation suggests increased risk aversion among investors, typically bearish for equities and supportive of energy prices. However, the extent to which the Iran conflict influences broader macroeconomics and Fed policy remains uncertain, introducing ambiguity in market pricing.",
+        "key_risks": [
+            "Escalation or de-escalation of the Iran conflict impacting energy supply and risk sentiment",
+            "Unexpected Fed policy changes in response to inflation or economic data",
+            "Market reactions to inflation persistence and growth concerns"
+        ],
+        "what_to_watch": [
+            "Developments in the Iran conflict and related geopolitical risk indicators",
+            "Fed communications and future interest rate guidance",
+            "Inflation data and economic growth indicators"
+        ]
+    },
+    {
+        "date": "2026-03-18",
+        "headline": "Micron Earnings Face High Expectations as Its Stock Keeps Rising",
+        "source": "Bloomberg",
+        "summary": "Soaring prices for memory chips have made Micron Technology Inc. one of the standout stocks of 2026, and its earnings after the close on Wednesday will give clues on whether the rally is sustainable.",
+        "event_type": "earnings",
+        "region": "US",
+        "affected_sectors": [
+            "technology",
+            "semiconductors"
+        ],
+        "affected_assets": [
+            "Micron Technology stock",
+            "semiconductor equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Possible volatility in Micron stock and semiconductor sector depending on earnings beat or miss",
+        "medium_term_impact": "Sustained earnings growth could support semiconductor sector and tech equities; weak results could pressure valuations",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "Rising Micron stock suggests some positive expectations are already priced in, but actual earnings outcome is unknown and could surprise the market.",
+        "confidence": "medium",
+        "reasoning": "Micron's earnings report is a key event given recent strong price trends in memory chips and the stock's rally. A strong earnings result could reinforce optimism and further boost tech and semiconductor equities. Conversely, failure to meet expectations could trigger a correction. The impact on interest rates and major asset classes is less direct and depends on broader economic implications of chip sector growth. Thus, the immediate effect is likely focused mainly on Micron and related equities.",
+        "key_risks": [
+            "Earnings miss causing sharp selloff in Micron stock",
+            "Broader semiconductor sector correction",
+            "Unclear impact on overall market sentiment given tech sector's size"
+        ],
+        "what_to_watch": [
+            "Micron's reported revenue and profit relative to high expectations",
+            "Guidance on memory chip price trends and demand",
+            "Market reaction in semiconductor and broader tech stocks post-earnings"
+        ]
+    },
+    {
+        "date": "2026-03-18 08:22:46",
+        "headline": "European Stocks Fall as Oil Spikes After Iran Gas Field Attacked",
+        "source": "Bloomberg",
+        "summary": "European stocks erased gains to trade lower as strikes on Iranian energy facilities pushed oil prices higher, reviving inflation fears and prompting traders to price two interest-rate hikes from the European Central Bank this year.",
+        "event_type": "geopolitical",
+        "region": "Europe",
+        "affected_sectors": [
+            "energy",
+            "financials",
+            "industrials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "European stocks",
+            "crude oil",
+            "government bonds"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "In the short term, elevated oil prices due to disruption in Iranian energy production increase inflation concerns, weighing on equity markets, particularly European stocks. Bond yields may rise as markets price in additional ECB rate hikes, leading to bond price declines.",
+        "medium_term_impact": "Medium term, persistent higher oil prices could slow economic growth in Europe through higher production costs and consumer prices, potentially leading to sustained market volatility. Financials might face margin pressure from increased borrowing costs, while energy sector profits may rise.",
+        "is_priced_in": "no",
+        "priced_in_reason": "The event is recent and has caused immediate market reactions, suggesting that the full impact of the oil price spike and anticipated ECB rate hikes are still being incorporated into prices.",
+        "confidence": "medium",
+        "reasoning": "The geopolitical event disrupting Iranian energy supplies directly affects oil prices, which influence inflation expectations and central bank policy in Europe. Rising inflation pressures prompt ECB rate hike expectations, negatively impacting equities and bonds. However, the duration and extent of the supply disruption remain uncertain, affecting confidence levels.",
+        "key_risks": [
+            "Escalation of geopolitical conflict in the Middle East",
+            "Sustained high oil prices leading to stagflation",
+            "ECB's policy response deviating from market expectations"
+        ],
+        "what_to_watch": [
+            "Oil price movements and supply updates from Iran",
+            "ECB announcements and interest rate decisions",
+            "European inflation and economic growth data"
+        ]
+    },
+    {
+        "date": "2026-03-17 22:33:48",
+        "headline": "Stocks, Bonds Fall on Powell’s Inflation Remarks: Markets Wrap",
+        "source": "Bloomberg",
+        "summary": "Wall Street remained on edge as the war in Iran raged on, with stocks and bonds falling after Federal Reserve Chair Jerome Powell said higher energy prices will push overall inflation.",
+        "event_type": "macroeconomic",
+        "region": "US",
+        "affected_sectors": [
+            "energy",
+            "financials",
+            "industrials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "equities",
+            "US Treasuries",
+            "energy commodities"
+        ],
+        "market_direction": "bearish",
+        "short_term_impact": "In the short term, equities and bonds declined due to heightened inflation concerns and risks to economic growth from rising energy prices linked to geopolitical tensions.",
+        "medium_term_impact": "Medium term impact could involve sustained inflationary pressure encouraging the Fed to maintain or tighten monetary policy, pressuring bonds further and dampening equity valuations, especially in rate-sensitive sectors.",
+        "is_priced_in": "uncertain",
+        "priced_in_reason": "It is unclear to what extent the markets had fully anticipated the Fed Chair's remarks and the evolving war in Iran; continuing volatility suggests incomplete pricing.",
+        "confidence": "medium",
+        "reasoning": "The Fed chair's comments directly link higher energy prices from geopolitical conflict to increased inflation, a known negative for bonds and equities due to expected tighter policy and cost pressures. However, exact market responses depend on how much of this is already reflected in prices and future Fed actions.",
+        "key_risks": [
+            "Escalation of the Iran war could further disrupt energy supplies, causing sharper inflation spikes; unexpected Fed policy shifts; broader economic slowdown reducing earnings."
+        ],
+        "what_to_watch": [
+            "Further Fed communications on inflation and rates; developments in Iran conflict; energy price movements."
+        ]
+    },
+    {
+        "date": "2026-03-17 22:28:31",
+        "headline": "Gold Tumbles as Soaring Energy Prices Dash Fed Rate Cut Hopes",
+        "source": "Bloomberg",
+        "summary": "Gold declined for a sixth day, its longest losing streak since late 2024, as surging energy prices and a hotter-than-expected inflation report added to speculation that the Federal Reserve will hold off from cutting interest rates this year.",
+        "event_type": "macroeconomic",
+        "region": "United States",
+        "affected_sectors": [
+            "energy",
+            "materials",
+            "financials",
+            "consumer discretionary"
+        ],
+        "affected_assets": [
+            "gold",
+            "energy stocks",
+            "US Treasury bonds",
+            "equities"
+        ],
+        "market_direction": "mixed",
+        "short_term_impact": "Bearish for gold and fixed income; mixed for equities with energy stocks gaining and rate-sensitive sectors under pressure.",
+        "medium_term_impact": "Potentially bearish for gold if Fed keeps rates higher for longer; supportive for energy sector due to sustained high energy prices; cautious for equities if inflation persists.",
+        "is_priced_in": "medium",
+        "priced_in_reason": "Markets had anticipated some inflation pressure, but the persistent energy price surge and renewed Fed hawkishness may not be fully priced in yet.",
+        "confidence": "medium",
+        "reasoning": "Rising energy prices contribute to inflation, diminishing hopes for Fed rate cuts, which typically supports gold as a hedge. With rate cut expectations fading, gold prices fall and fixed income yields rise, making bonds less attractive. Energy sector benefits from higher prices, creating a divergence in equity performance. However, some uncertainty remains about how quickly the Fed will react and how inflation will evolve.",
+        "key_risks": [
+            "Energy price volatility could reverse quickly, altering inflation outlook",
+            "Fed's policy response timing and magnitude remain uncertain",
+            "Equity market reactions may be influenced by broader macroeconomic factors"
+        ],
+        "what_to_watch": [
+            "US inflation data and Fed communications",
+            "Energy price trends and supply developments",
+            "Equity performance in rate-sensitive versus energy sectors"
+        ]
+    }
+]
